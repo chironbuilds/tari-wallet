@@ -1,6 +1,6 @@
 {
   "name": "sapient-wallet",
-  "version": "0.11.4",
+  "version": "0.11.5",
   "description": "Sapient — a self-custody Chrome extension wallet for Tari Ootle (L2) — holds its own seed, signs and submits transactions directly to the network, no wallet daemon required.",
   "homepage": "https://chromewebstore.google.com/detail/tari-ootle-wallet/demkeckolenopkgnfbnpflkpbbdhpgkl",
   "private": true,
@@ -41,9 +41,9 @@
     "@chironbuilder/ootle-sdk": "^0.7.0",
     "@fontsource-variable/geist": "5.3.0",
     "@fontsource-variable/geist-mono": "5.3.0",
-    "@noble/ciphers": "^2.2.0",
-    "@noble/hashes": "^2.2.0",
-    "@reown/walletkit": "^1.6.0",
+    "@noble/ciphers": "^2.5.0",
+    "@noble/hashes": "^2.5.1",
+    "@reown/walletkit": "^1.7.0",
     "@tari-project/ootle": "^0.23.0",
     "@tari-project/ootle-indexer": "^0.23.0",
     "@tari-project/ootle-secret-key-wallet": "^0.23.0",
@@ -51,9 +51,9 @@
     "@tari-project/ootle-wallet-daemon-signer": "^0.23.0",
     "@tari-project/ootle-wasm": "^0.57.0",
     "@tari-project/ootle-wasm-bor": "^0.57.0",
-    "@walletconnect/core": "^2.26.0",
-    "@walletconnect/utils": "^2.26.0",
-    "hash-wasm": "^4.12.0",
+    "@walletconnect/core": "^2.26.2",
+    "@walletconnect/utils": "^2.26.2",
+    "hash-wasm": "^4.13.0",
     "qrcode-generator": "^2.0.4"
   },
   "devDependencies": {
